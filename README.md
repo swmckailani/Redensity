@@ -28,7 +28,7 @@ Setiap perubahan bisa dicoba dulu lewat **mode uji coba 15 detik** — kalau tid
 - Wireless debugging perlu diaktifkan lagi setelah HP restart (keterbatasan Android, bukan app-nya)
 
 ## Instalasi
-1. Unduh `Redensity-v1.0.apk` dari [Releases](../../releases).
+1. Unduh `Redensity-v1.6.apk` dari [Releases](../../releases).
 2. Install (izinkan "install dari sumber tidak dikenal" bila diminta).
 3. Install dan jalankan **Shizuku**.
 4. Buka Redensity → izinkan akses Shizuku.
