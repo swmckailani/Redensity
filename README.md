@@ -1,6 +1,8 @@
 # Redensity
 
-Redensity adalah aplikasi Android **gratis dan open source** untuk **mengecilkan resolusi dan density layar** (dpi) — mis. ke 720p / 540p — **tanpa root**, lewat **Shizuku**. Cocok untuk HP lama, menghemat baterai, atau memperingan UI yang berat.
+Redensity adalah aplikasi Android **gratis dan open source** untuk **mengecilkan resolusi dan density layar** (dpi) — mis. ke 720p / 540p — **tanpa root**, lewat **Shizuku**. Cocok untuk HP lama, menghemat baterai, **membantu performa lebih ringan**, atau memperingan UI yang berat.
+
+Mengurangi jumlah piksel yang digambar sistem setiap frame juga **membantu beban GPU lebih ringan**, UI lebih responsif, dan hemat daya — cocok untuk gaming atau HP dengan spesifikasi terbatas.
 
 Setiap perubahan bisa dicoba dulu lewat **mode uji coba 15 detik** — kalau tidak cocok, tampilan kembali otomatis.
 
@@ -15,6 +17,7 @@ Setiap perubahan bisa dicoba dulu lewat **mode uji coba 15 detik** — kalau tid
 - Slider density (120–480 dpi)
 - **Profil**: profil buatan sendiri (bisa disimpan, diterapkan, dan dihapus) — tombol 1440p dan profil di atas 1080p meminta konfirmasi
 - **Mode gelap** (permanen)
+- **Bantu performa**: resolusi & density lebih rendah = kurang piksel yang diproses GPU, UI lebih ringan dan hemat daya
 - **Bahasa Indonesia**
 - **Kontrol dari PC via ADB**: langsung dari komputer lewat USB / wireless debugging (lihat [docs/PC-CONTROL.md](docs/PC-CONTROL.md)) — juga lewat pairing QR dengan Redensity Desktop
 - Tombol **Reset Resolusi** kapan pun, baik di luar maupun di dalam uji coba
@@ -46,7 +49,7 @@ cd Redensity
 Butuh JDK 17 + Android SDK (compileSdk 35). Lihat `local.properties.example`. Jangan pernah commit `release.keystore` (sudah masuk `.gitignore`).
 
 ## Keamanan
-Redensity hanya mengubah `wm size` / `wm density` — perintah yang sama dipakai ADB shell. Tidak bisa merusak HP: kembalikan kapan pun lewat app, atau restart (setelah restart mungkin perlu `wm size reset` via PC). Beberapa ROM mungkin tampil aneh pada resolusi rendah — makanya ada uji coba 15 detik.
+Redensity hanya mengubah `wm size` / `wm density` — perintah yang sama dipakai ADB shell. Tidak bisa merusak HP: kembalikan kapan pun lewat app, atau restart (setelah restart mungkin perlu `wm size reset` via PC). Beberapa ROM mungkin tampil aneh pada resolusi rendah — makanya ada uji coba 15 detik. Karena perubahan dapat dikembalikan kapan pun, aman untuk dicoba sebagai cara memperingan performa HP.
 
 ## Lisensi
 MIT — lihat [LICENSE](LICENSE).
