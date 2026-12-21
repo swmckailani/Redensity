@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Redensity</string>
+
+    <!-- Trial -->
+    <string name="trial_applying">Applying trial: %1$s (15 seconds)</string>
+    <string name="trial_save">SAVE</string>
+    <string name="trial_revert">REVERT</string>
+    <string name="trial_countdown">Auto-revert in %1$d seconds</string>
+    <string name="trial_saved">Settings saved</string>
+    <string name="trial_saved_msg">Trial saved. Settings are now permanent.</string>
+    <string name="trial_reverted_msg">Reverted to previous settings</string>
+    <string name="trial_revert_fail">Failed to revert (Shizuku is not active). Try again when Shizuku is active.</string>
+    <string name="trial_finish_first">Finish the trial first (SAVE / REVERT)</string>
+    <string name="trial_read_failed">Failed to read display settings — trial cancelled</string>
+    <string name="trial_pending_block">Finish the trial first (SAVE / REVERT)</string>
+    <string name="trial_leftover_reverted">Interrupted trial has been reverted to previous settings</string>
+    <string name="trial_inactive">Trial ended — reverted to previous settings</string>
+
+    <!-- Status -->
+    <string name="status_checking">Shizuku: checking…</string>
+    <string name="status_not_running">Shizuku: NOT running</string>
+    <string name="status_not_granted">Shizuku: running, permission not granted</string>
+    <string name="status_connecting">Shizuku: active, connecting to service…</string>
+    <string name="status_active">Shizuku: active</string>
+    <string name="size_unknown">unknown (Shizuku is not active)</string>
+    <string name="density_unknown">unknown</string>
+    <string name="current_size_density">Resolution: %1$s | Density: %2$s</string>
+
+    <!-- Actions -->
+    <string name="section_resolution">Choose resolution</string>
+    <string name="btn_360p">360p</string>
+    <string name="btn_480p">480p</string>
+    <string name="btn_540p">540p</string>
+    <string name="btn_720p">720p</string>
+    <string name="btn_1080p">1080p</string>
+    <string name="warning_2k">Warning: 2K may lag while gaming</string>
+    <string name="btn_reset">Reset Resolution</string>
+    <string name="btn_refresh">Refresh status</string>
+    <string name="section_profiles">Profiles</string>
+    <string name="btn_save_profile">SAVE PROFILE</string>
+    <string name="section_density">Set density (dpi)</string>
+    <string name="density_value">Density: %1$d dpi</string>
+
+    <!-- Theme & language -->
+
+    <!-- Profiles -->
+    <string name="profile_shizuku_inactive">(Shizuku is not active)</string>
+    <string name="profile_delete_title">Delete profile?</string>
+    <string name="profile_delete">Delete</string>
+    <string name="profile_cancel">Cancel</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="profile_save">Save</string>
+    <string name="profile_format">profile %1$s</string>
+    <string name="profile_name_hint">Profile name, e.g. Gaming 720p</string>
+    <string name="profile_save_title">Save profile (%1$dpx, %2$ddpi)</string>
+    <string name="profile_empty_name">Empty name</string>
+
+    <!-- Service / error -->
+    <string name="service_not_connected">Shizuku service is not connected, please try again.</string>
+    <string name="reminder_reinflate">Close &amp; reopen other apps to restore their layout</string>
+    <string name="shizuku_not_running">Shizuku is not running. Enable Shizuku first (wireless debugging / adb).</string>
+
+    <!-- PC control -->
+    <string name="pc_trial_active">Redensity: a trial is in progress — PC commands rejected</string>
+    <string name="pc_shizuku_inactive">Redensity PC: Shizuku is not active on the device</string>
+    <string name="pc_reset_done">Redensity PC: restored to default settings</string>
+    <string name="btn_1440p">1440p</string>
+    <string name="warning_2k_title">Apply 2K resolution?</string>
+    <string name="warning_2k_message">2K (QHD+) is not recommended for gaming — it may lag. Apply anyway?</string>
+    <string name="warning_2k_apply">Apply anyway</string>
+    <string name="profile_empty">No profiles yet</string>
+    <string name="size_override">%1$dx%2$d (override; original %3$dx%4$d)</string>
+    <string name="trial_dialog_title">Keep this resolution?</string>
+    <string name="apply_confirm_title">Apply this resolution?</string>
+    <string name="apply_confirm_message">%1$s\n\nTrial for 15 seconds - auto-reverts if ignored.</string>
+    <string name="apply_confirm_apply">Apply</string>
+    <string name="apply_confirm_detail">%1$dx%2$d @ %3$d dpi</string>
+</resources>
