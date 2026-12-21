@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Redensity</string>
+
+    <!-- 试用 -->
+    <string name="trial_applying">正在应用试用设置：%1$s（15 秒）</string>
+    <string name="trial_save">保存</string>
+    <string name="trial_revert">还原</string>
+    <string name="trial_countdown">将在 %1$d 秒后自动还原</string>
+    <string name="trial_saved">设置已保存</string>
+    <string name="trial_saved_msg">试用设置已保存，现已永久生效。</string>
+    <string name="trial_reverted_msg">已还原到之前的设置</string>
+    <string name="trial_revert_fail">还原失败（Shizuku 未激活）。请在 Shizuku 激活后重试。</string>
+    <string name="trial_finish_first">请先完成试用（保存 / 还原）</string>
+    <string name="trial_read_failed">读取屏幕设置失败——试用已取消</string>
+    <string name="trial_pending_block">请先完成试用（保存 / 还原）</string>
+    <string name="trial_leftover_reverted">中断的试用已还原到之前的设置</string>
+    <string name="trial_inactive">试用结束——已还原到之前的设置</string>
+
+    <!-- 状态 -->
+    <string name="status_checking">Shizuku：正在检查…</string>
+    <string name="status_not_running">Shizuku：未运行</string>
+    <string name="status_not_granted">Shizuku：正在运行，但尚未授权</string>
+    <string name="status_connecting">Shizuku：已激活，正在连接服务…</string>
+    <string name="status_active">Shizuku：已激活</string>
+    <string name="size_unknown">未知（Shizuku 未激活）</string>
+    <string name="density_unknown">未知</string>
+    <string name="current_size_density">分辨率：%1$s | 密度：%2$s</string>
+
+    <!-- 操作 -->
+    <string name="section_resolution">选择分辨率</string>
+    <string name="btn_360p">360p</string>
+    <string name="btn_480p">480p</string>
+    <string name="btn_540p">540p</string>
+    <string name="btn_720p">720p</string>
+    <string name="btn_1080p">1080p</string>
+    <string name="warning_2k">警告：2K 在游戏时可能会卡顿</string>
+    <string name="btn_reset">重置分辨率</string>
+    <string name="btn_refresh">刷新状态</string>
+    <string name="section_profiles">配置文件</string>
+    <string name="btn_save_profile">保存配置文件</string>
+    <string name="section_density">设置密度（dpi）</string>
+    <string name="density_value">密度：%1$d dpi</string>
+
+    <!-- 主题与语言 -->
+
+    <!-- 配置文件 -->
+    <string name="profile_shizuku_inactive">（Shizuku 未激活）</string>
+    <string name="profile_delete_title">删除配置文件？</string>
+    <string name="profile_delete">删除</string>
+    <string name="profile_cancel">取消</string>
+    <string name="profile_saved">配置文件已保存</string>
+    <string name="profile_save">保存</string>
+    <string name="profile_format">配置文件 %1$s</string>
+    <string name="profile_name_hint">配置文件名称，例如 游戏 720p</string>
+    <string name="profile_save_title">保存配置文件（%1$dpx，%2$ddpi）</string>
+    <string name="profile_empty_name">名称为空</string>
+
+    <!-- 服务 / 错误 -->
+    <string name="service_not_connected">Shizuku 服务未连接，请重试。</string>
+    <string name="reminder_reinflate">关闭并重新打开其他应用以恢复其布局</string>
+    <string name="shizuku_not_running">Shizuku 未运行。请先启用 Shizuku（无线调试 / adb）。</string>
+
+    <!-- 电脑控制 -->
+    <string name="pc_trial_active">Redensity：试用正在进行中——已拒绝来自电脑的命令</string>
+    <string name="pc_shizuku_inactive">Redensity PC：设备上的 Shizuku 未激活</string>
+    <string name="pc_reset_done">Redensity PC：已恢复默认设置</string>
+    <string name="btn_1440p">1440p</string>
+    <string name="warning_2k_title">应用 2K 分辨率？</string>
+    <string name="warning_2k_message">不建议在游戏时使用 2K（QHD+）——可能会卡顿。仍要应用吗？</string>
+    <string name="warning_2k_apply">仍然应用</string>
+    <string name="profile_empty">暂无配置文件</string>
+    <string name="size_override">%1$dx%2$d（已覆盖；原为 %3$dx%4$d）</string>
+    <string name="trial_dialog_title">保留此分辨率？</string>
+    <string name="apply_confirm_title">应用此分辨率？</string>
+    <string name="apply_confirm_message">%1$s\n\n试用 15 秒——若不操作将自动还原。</string>
+    <string name="apply_confirm_apply">应用</string>
+    <string name="apply_confirm_detail">%1$dx%2$d @ %3$d dpi</string>
+</resources>
