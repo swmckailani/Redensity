@@ -18,7 +18,7 @@ Setiap perubahan bisa dicoba dulu lewat **mode uji coba 15 detik** — kalau tid
 - **Profil**: profil buatan sendiri (bisa disimpan, diterapkan, dan dihapus) — tombol 1440p dan profil di atas 1080p meminta konfirmasi
 - **Mode gelap** (permanen)
 - **Bantu performa**: resolusi & density lebih rendah = kurang piksel yang diproses GPU, UI lebih ringan dan hemat daya
-- **Bahasa Indonesia**
+- **Bahasa**: Indonesia / English / 简体中文 — mengikuti bahasa sistem Android
 - **Kontrol dari PC via ADB**: langsung dari komputer lewat USB / wireless debugging (lihat [docs/PC-CONTROL.md](docs/PC-CONTROL.md)) — juga lewat pairing QR dengan Redensity Desktop
 - Tombol **Reset Resolusi** kapan pun, baik di luar maupun di dalam uji coba
 
